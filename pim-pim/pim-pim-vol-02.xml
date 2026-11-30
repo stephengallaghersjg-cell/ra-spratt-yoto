@@ -8,7 +8,7 @@
     <copyright>© 2026 Silly Stories for Kids</copyright>
     <description>Pim Pim stories, oldest first, selected from episode titles and descriptions.</description>
     <image>
-      <url>https://megaphone.imgix.net/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>Silly Stories for Kids</title>
       <link>http://www.sillystoriesforkids.com</link>
     </image>
@@ -31,7 +31,7 @@ Okay, let’s go!
       <ns1:name>Samuel Ramsden</ns1:name>
       <ns1:email>sam@sillystoriesforkids.com</ns1:email>
     </ns1:owner>
-    <ns1:image href="https://megaphone.imgix.net/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+    <ns1:image href="https://megaphone-images.spotifycdn.com/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <ns1:category text="Kids &amp; Family">
       <ns1:category text="Stories for Kids" />
     </ns1:category>

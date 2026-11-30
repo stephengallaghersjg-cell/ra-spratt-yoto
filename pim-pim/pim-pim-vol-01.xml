@@ -8,7 +8,7 @@
     <copyright>© 2026 Silly Stories for Kids</copyright>
     <description>Pim Pim stories, oldest first, selected from episode titles and descriptions.</description>
     <image>
-      <url>https://megaphone.imgix.net/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>Silly Stories for Kids</title>
       <link>http://www.sillystoriesforkids.com</link>
     </image>
@@ -31,7 +31,7 @@ Okay, let’s go!
       <ns1:name>Samuel Ramsden</ns1:name>
       <ns1:email>sam@sillystoriesforkids.com</ns1:email>
     </ns1:owner>
-    <ns1:image href="https://megaphone.imgix.net/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+    <ns1:image href="https://megaphone-images.spotifycdn.com/podcasts/3aab0810-2cb5-11f1-995e-9f5c52c70511/image/015aba3dc8edbf5806a70add9faa4645.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <ns1:category text="Kids &amp; Family">
       <ns1:category text="Stories for Kids" />
     </ns1:category>
@@ -434,7 +434,7 @@ OK… Let's Go! 🚀😆</description>
       <pubDate>Mon, 19 Jan 2026 12:00:00 GMT</pubDate>
       <ns1:episodeType>bonus</ns1:episodeType>
       <ns1:author>Samuel Ramsden</ns1:author>
-      <ns1:image href="https://megaphone.imgix.net/podcasts/ff33f592-65ff-11f1-8c69-b77765d6e93e/image/95ac2e14a5767b95ec582f8ffbb3f053.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <ns1:image href="https://megaphone-images.spotifycdn.com/podcasts/ff33f592-65ff-11f1-8c69-b77765d6e93e/image/95ac2e14a5767b95ec582f8ffbb3f053.jpeg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <ns1:subtitle />
       <ns1:summary>🎧✨ It's another episode of Pim Pim Reeds Rong! This time Pim Pim's "reading" Where on Earth is Mum? by Abbey Clerke 📖... except it somehow turns into an epic, around-the-world hunt for a puppy! 🐶 Desert pyramids 🏜️, penguin rides in Antarctica 🐧, a very confused shark 🦈, and a trip to the moon 🌙 — Pim Pim covers it all and gets basically NONE of it right! Spoiler: still no puppy by the end. 😂
 
@@ -574,7 +574,7 @@ In this episode, Pim Pim looks through the pictures in our brand-new book,&amp;n
       <pubDate>Fri, 16 Jan 2026 12:00:00 GMT</pubDate>
       <ns1:episodeType>bonus</ns1:episodeType>
       <ns1:author>Samuel Ramsden</ns1:author>
-      <ns1:image href="https://megaphone.imgix.net/podcasts/cc4d61d2-85b1-11f1-a2d4-5f1bf7473c47/image/643b88f409d35ec1774ec25108077d35.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <ns1:image href="https://megaphone-images.spotifycdn.com/podcasts/cc4d61d2-85b1-11f1-a2d4-5f1bf7473c47/image/643b88f409d35ec1774ec25108077d35.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <ns1:subtitle />
       <ns1:summary>🎉&amp;nbsp;A Super Special Bonus Episode!&amp;nbsp;🎉
 

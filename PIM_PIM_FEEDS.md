@@ -1,6 +1,6 @@
 # Pim Pim Yoto podcast feeds
 
-Source episodes checked: 291. Episodes mentioning Pim Pim in title/description: 37. Volumes: 2.
+Source episodes checked: 294. Episodes mentioning Pim Pim in title/description: 37. Volumes: 2.
 
 ## Volume 01 (25 episodes)
 
