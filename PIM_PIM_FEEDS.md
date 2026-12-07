@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/stephengallaghersjg-cell/ra-spratt-yoto/main/p
 - 🎲🐍 Snakes and Ladders, Wheels and Chairs 🪜🦽
 - 🐶🐱🐰 Pim Pim Gets a Pet 🐠🐭🦆
 - ✂️🧋Get a Job🧋✂️
-- 🍫 Wheres My Chocolate Bar? 🍫
+- 🍫 Where's My Chocolate Bar? 🍫
 - 🪭 The Fan 🪭
 - 🧦 Missing Socks 🧦
 - 🏃🏾🧸 The Teddy's Trail 🧸🏃🏼‍♀️
