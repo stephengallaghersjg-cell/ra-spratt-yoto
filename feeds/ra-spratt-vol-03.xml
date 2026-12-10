@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 03 — Other Stories 039–057</title>
+  <title>R.A. Spratt Vol. 03 — Other Stories 039–058</title>
 
-  <lastBuildDate>Thu, 03 Dec 2026 14:00:01 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:00:00 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -414,6 +414,27 @@
     <ns3:keywords />
     <ns3:season>2</ns3:season>
     <ns3:episode>10</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Something in the Bushes - Chapter 10 - The Peski Kids</ns3:title>
+    <title>Something in the Bushes - Chapter 10 - The Peski Kids</title>
+    <ns3:summary>Dad hears something strange in the garden and finds the courage to investigate whether he needs to run away. Hello, it’s December which means I’m about to head out on the road to perform my Christmas show - ‘Christmas Stories with R.A. Spratt’. This year I’ll be appearing at   The Q Theatre, in Auckland, on December 12th  The Dolphin Theatre, in Perth on December 19th  The Glen St Theatre, in Sydney on December 21st   The Round Theatre in Melbourne on December 22...</ns3:summary>
+    <description>&lt;p&gt;Dad hears something strange in the garden and finds the courage to investigate whether he needs to run away.&lt;/p&gt;&lt;p&gt;Hello, it’s December which means I’m about to head out on the road to perform my Christmas show - ‘Christmas Stories with R.A. Spratt’. This year I’ll be appearing at &lt;/p&gt;&lt;p&gt; The Q Theatre, in Auckland, on December 12th&lt;/p&gt;&lt;p&gt; The Dolphin Theatre, in Perth on December 19th&lt;/p&gt;&lt;p&gt; The Glen St Theatre, in Sydney on December 21st &lt;/p&gt;&lt;p&gt; The Round Theatre in Melbourne on December 22nd&lt;/p&gt;&lt;p&gt;Here&amp;apos;s the link for tickets &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/l&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;Dad hears something strange in the garden and finds the courage to investigate whether he needs to run away.&lt;/p&gt;&lt;p&gt;Hello, it’s December which means I’m about to head out on the road to perform my Christmas show - ‘Christmas Stories with R.A. Spratt’. This year I’ll be appearing at &lt;/p&gt;&lt;p&gt; The Q Theatre, in Auckland, on December 12th&lt;/p&gt;&lt;p&gt; The Dolphin Theatre, in Perth on December 19th&lt;/p&gt;&lt;p&gt; The Glen St Theatre, in Sydney on December 21st &lt;/p&gt;&lt;p&gt; The Round Theatre in Melbourne on December 22nd&lt;/p&gt;&lt;p&gt;Here&amp;apos;s the link for tickets &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/l&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/10245631-something-in-the-bushes-chapter-10-the-peski-kids.mp3" length="3202756" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-10245631</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns2:transcript url="https://www.buzzsprout.com/852289/10245631/transcript" type="text/html" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/10245631/transcript.json" type="application/json" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/10245631/transcript.srt" type="application/x-subrip" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/10245631/transcript.vtt" type="text/vtt" />
+    <ns3:duration>263</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>2</ns3:season>
+    <ns3:episode>11</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>
