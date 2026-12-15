@@ -1,6 +1,6 @@
 # Pim Pim Yoto podcast feeds
 
-Source episodes checked: 294. Episodes mentioning Pim Pim in title/description: 37. Volumes: 2.
+Source episodes checked: 297. Episodes mentioning Pim Pim in title/description: 37. Volumes: 2.
 
 ## Volume 01 (25 episodes)
 
@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/stephengallaghersjg-cell/ra-spratt-yoto/main/p
 - 📚✨ Special Episode - Pim Pim Reeds Rong! ✨📚
 - 🟣 🔵 🟢 The Bounciest Ball 🟢 🔵 🟣
 - 📖 🌏 Special Episode - Pim Pim Reeds Rong - Where on Earth is Mum by Abbey Clerke 🌏 📖
-- 🍦❄️🌈  Whether the Weather Be Ice-cream  🌈❄️🍦
+- 🍦❄️🌈  Whether the Weather Be Ice Cream  🌈❄️🍦
 - 🍹🏊‍♂️🏠 Home Havoc 🏠🏊‍♂️🍹
 - 🎉 Pim Pim Reeds Rong - OK Let's Go by Silly Stories for Kids! 🎉
 
@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/stephengallaghersjg-cell/ra-spratt-yoto/main/p
 
 https://raw.githubusercontent.com/stephengallaghersjg-cell/ra-spratt-yoto/main/pim-pim/pim-pim-vol-02.xml
 
-- 🪑 Thats Not My Chair! 🪑
+- 🪑 That's Not My Chair! 🪑
 - 🎶 Pim Pim Goes to a... Not Telling 😜
 - 🎭💜✨ The Pim-Pim-pectacular ✨💜🎭
 - 🎲🐍 Snakes and Ladders, Wheels and Chairs 🪜🦽
