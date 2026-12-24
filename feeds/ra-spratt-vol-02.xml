@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 02 — Other Stories 020–039</title>
+  <title>R.A. Spratt Vol. 02 — Other Stories 021–040</title>
 
-  <lastBuildDate>Thu, 17 Dec 2026 13:20:08 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:00:02 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -42,25 +42,6 @@
   </ns3:category>
   <ns2:person role="host" href="http://raspratt.com" img="https://storage.buzzsprout.com/dvl4jzsy7f5a4e6ezan7ddrah0sl">R.A. Spratt</ns2:person>
   <item>
-    <ns3:title>Ant and Chelly Break Records - Part 1</ns3:title>
-    <title>Ant and Chelly Break Records - Part 1</title>
-    <ns3:summary>When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it's a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives... Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... ht...</ns3:summary>
-    <description>&lt;p&gt;When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it&amp;apos;s a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives...&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
-    <ns4:encoded>&lt;p&gt;When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it&amp;apos;s a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives...&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
-    <enclosure url="https://www.buzzsprout.com/852289/episodes/6011473-ant-and-chelly-break-records-part-1.mp3" length="9000027" type="audio/mpeg" />
-    <ns3:author>R.A. Spratt</ns3:author>
-    <guid isPermaLink="false">Buzzsprout-6011473</guid>
-    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
-    <ns2:transcript url="https://www.buzzsprout.com/852289/6011473/transcript" type="text/html" />
-    <ns2:soundbite startTime="138.559" duration="50.5" />
-    <ns3:duration>746</ns3:duration>
-    <ns3:keywords />
-    <ns3:season>1</ns3:season>
-    <ns3:episode>38</ns3:episode>
-    <ns3:episodeType>full</ns3:episodeType>
-    <ns3:explicit>false</ns3:explicit>
-  </item>
-  <item>
     <ns3:title>Ant and Chelly Break Records - Part 2</ns3:title>
     <title>Ant and Chelly Break Records - Part 2</title>
     <ns3:summary>When their attempts to break records on Earth don't work out, Ant and Chelly get the brilliant idea - to try breaking records somewhere else! This soon leads to terrible consequences. Luckily they now have the skilled to fix their own hair brained disasters. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee us...</ns3:summary>
@@ -69,7 +50,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/6012037-ant-and-chelly-break-records-part-2.mp3" length="12633764" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-6012037</guid>
-    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/6012037/transcript" type="text/html" />
     <ns3:duration>1049</ns3:duration>
     <ns3:keywords />
@@ -87,7 +68,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/6522952-a-tall-tale-about-giants-and-libraries.mp3" length="9281217" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-6522952</guid>
-    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/6522952/transcript" type="text/html" />
     <ns2:soundbite startTime="485.5" duration="29.5" />
     <ns3:duration>769</ns3:duration>
@@ -106,7 +87,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/6687644-friday-barnes-and-the-case-of-the-incriminating-trousers.mp3" length="16476937" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-6687644</guid>
-    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/6687644/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/6687644/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/6687644/transcript.srt" type="application/x-subrip" />
@@ -128,7 +109,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/7026172-a-tall-tale-about-seashells-and-zombies.mp3" length="9182470" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-7026172</guid>
-    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/7026172/transcript" type="text/html" />
     <ns3:duration>761</ns3:duration>
     <ns3:keywords />
@@ -146,7 +127,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/7042240-friday-barnes-and-the-case-of-something-in-the-stroganoff.mp3" length="11421931" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-7042240</guid>
-    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/7042240/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7042240/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7042240/transcript.srt" type="application/x-subrip" />
@@ -168,7 +149,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/7428673-friday-barnes-and-the-case-of-the-stolen-diamond.mp3" length="15600147" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-7428673</guid>
-    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/7428673/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7428673/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7428673/transcript.srt" type="application/x-subrip" />
@@ -190,7 +171,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/7439902-friday-barnes-and-the-case-of-the-lost-passport.mp3" length="11403103" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-7439902</guid>
-    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/7439902/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7439902/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/7439902/transcript.srt" type="application/x-subrip" />
@@ -212,7 +193,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/7648468-a-tall-tale-about-big-sisters-and-alternate-realities.mp3" length="8250246" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-7648468</guid>
-    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/7648468/transcript" type="text/html" />
     <ns2:soundbite startTime="67.0" duration="38.0" />
     <ns3:duration>683</ns3:duration>
@@ -231,7 +212,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8096554-a-tall-tale-about-socks-and-goblins.mp3" length="8282497" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8096554</guid>
-    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8096554/transcript" type="text/html" />
     <ns2:soundbite startTime="199.205" duration="40.0" />
     <ns3:duration>686</ns3:duration>
@@ -250,7 +231,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8131938-friday-barnes-and-the-case-of-the-boy-who-was-kidnapped.mp3" length="13052595" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8131938</guid>
-    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8131938/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8131938/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8131938/transcript.srt" type="application/x-subrip" />
@@ -272,7 +253,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8236825-a-tall-tale-about-faces-and-green-tights.mp3" length="9214765" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8236825</guid>
-    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8236825/transcript" type="text/html" />
     <ns3:duration>764</ns3:duration>
     <ns3:keywords />
@@ -290,7 +271,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8361753-a-tall-tale-about-floating-leaves-and-vegetarian-spiders.mp3" length="10072136" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8361753</guid>
-    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8361753/transcript" type="text/html" />
     <ns2:soundbite startTime="298.0" duration="38.0" />
     <ns3:duration>835</ns3:duration>
@@ -309,7 +290,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8484773-friday-barnes-and-the-case-of-the-disappearing-doctor.mp3" length="17644604" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8484773</guid>
-    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8484773/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8484773/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8484773/transcript.srt" type="application/x-subrip" />
@@ -331,7 +312,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8539118-a-tall-tale-about-the-extinction-of-the-dinosaurs-and-cherry-blossum.mp3" length="8213914" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8539118</guid>
-    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8539118/transcript" type="text/html" />
     <ns2:soundbite startTime="19.82" duration="30.0" />
     <ns3:duration>680</ns3:duration>
@@ -350,7 +331,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8727761-a-tall-tale-about-cardboard-boxes-and-al-capone.mp3" length="10921614" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8727761</guid>
-    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8727761/transcript" type="text/html" />
     <ns3:duration>906</ns3:duration>
     <ns3:keywords />
@@ -368,7 +349,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8723558-friday-barnes-and-case-of-the-wet-boy.mp3" length="13079517" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8723558</guid>
-    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8723558/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8723558/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8723558/transcript.srt" type="application/x-subrip" />
@@ -389,7 +370,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8909802-friday-barnes-and-the-river-challenge.mp3" length="12426561" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8909802</guid>
-    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8909802/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8909802/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/8909802/transcript.srt" type="application/x-subrip" />
@@ -410,7 +391,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/8946954-a-tall-tale-about-cats-dogs-and-fighting-crime-with-the-queen.mp3" length="8211074" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-8946954</guid>
-    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/8946954/transcript" type="text/html" />
     <ns3:duration>680</ns3:duration>
     <ns3:keywords />
@@ -428,12 +409,33 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/9145662-a-tall-tale-about-valkyries-and-mullets.mp3" length="7553683" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-9145662</guid>
-    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/9145662/transcript" type="text/html" />
     <ns3:duration>625</ns3:duration>
     <ns3:keywords />
     <ns3:season>1</ns3:season>
     <ns3:episode>81</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Friday Barnes and the Case of the Sleepy Psychologist</ns3:title>
+    <title>Friday Barnes and the Case of the Sleepy Psychologist</title>
+    <ns3:summary>When Friday is sent to see the school counsellor, she soon uncovers a mystery. The counsellor can't keep her eyes open. Friday takes advantage of the opportunity to avoid talking about herself. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a...</ns3:summary>
+    <description>&lt;p&gt;When Friday is sent to see the school counsellor, she soon uncovers a mystery. The counsellor can&amp;apos;t keep her eyes open. Friday takes advantage of the opportunity to avoid talking about herself.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;When Friday is sent to see the school counsellor, she soon uncovers a mystery. The counsellor can&amp;apos;t keep her eyes open. Friday takes advantage of the opportunity to avoid talking about herself.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/9219720-friday-barnes-and-the-case-of-the-sleepy-psychologist.mp3" length="12373616" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-9219720</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns2:transcript url="https://www.buzzsprout.com/852289/9219720/transcript" type="text/html" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/9219720/transcript.json" type="application/json" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/9219720/transcript.srt" type="application/x-subrip" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/9219720/transcript.vtt" type="text/vtt" />
+    <ns3:duration>1027</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>1</ns3:season>
+    <ns3:episode>83</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>

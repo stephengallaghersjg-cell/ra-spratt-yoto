@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 07 — Other Stories 120–139</title>
+  <title>R.A. Spratt Vol. 07 — Other Stories 121–140</title>
 
-  <lastBuildDate>Thu, 17 Dec 2026 13:20:08 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:00:02 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -42,23 +42,6 @@
   </ns3:category>
   <ns2:person role="host" href="http://raspratt.com" img="https://storage.buzzsprout.com/dvl4jzsy7f5a4e6ezan7ddrah0sl">R.A. Spratt</ns2:person>
   <item>
-    <ns3:title>Chapter 16 - Training - The Peski Kids 3, Stuck in the Mud</ns3:title>
-    <title>Chapter 16 - Training - The Peski Kids 3, Stuck in the Mud</title>
-    <ns3:summary>April and Tom start training with the visiting Olympian. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
-    <description>&lt;p&gt;April and Tom start training with the visiting Olympian.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
-    <ns4:encoded>&lt;p&gt;April and Tom start training with the visiting Olympian.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
-    <enclosure url="https://www.buzzsprout.com/852289/episodes/11090517-chapter-16-training-the-peski-kids-3-stuck-in-the-mud.mp3" length="6323981" type="audio/mpeg" />
-    <ns3:author>R.A. Spratt</ns3:author>
-    <guid isPermaLink="false">Buzzsprout-11090517</guid>
-    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
-    <ns3:duration>523</ns3:duration>
-    <ns3:keywords />
-    <ns3:season>4</ns3:season>
-    <ns3:episode>18</ns3:episode>
-    <ns3:episodeType>full</ns3:episodeType>
-    <ns3:explicit>false</ns3:explicit>
-  </item>
-  <item>
     <ns3:title>Chapter 17 - Mud Therapy - The Peski Kids 3, Stuck in the Mud</ns3:title>
     <title>Chapter 17 - Mud Therapy - The Peski Kids 3, Stuck in the Mud</title>
     <ns3:summary>Loretta help Joe train for muddy part of the mud run. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
@@ -67,7 +50,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11090523-chapter-17-mud-therapy-the-peski-kids-3-stuck-in-the-mud.mp3" length="4455396" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11090523</guid>
-    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>367</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -84,7 +67,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11098870-chapter-18-19-the-build-the-peski-kids-3-stuck-in-the-mud.mp3" length="5561322" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11098870</guid>
-    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>459</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -101,7 +84,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11098875-chapter-20-the-complaining-the-peski-kids-3-stuck-in-the-mud.mp3" length="5876360" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11098875</guid>
-    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>486</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -118,7 +101,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11106705-chapter-21-22-more-pressure-the-peski-kids-3-stuck-in-the-mud.mp3" length="7265976" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11106705</guid>
-    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>601</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -135,7 +118,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11106957-chapter-23-and-so-it-begins-the-peski-kids-3-stuck-in-the-mud.mp3" length="11956101" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11106957</guid>
-    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>992</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -152,7 +135,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11113259-chapter-24-i-can-t-take-it-anymore-the-peski-kids-3-stuck-in-the-mud.mp3" length="4965434" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11113259</guid>
-    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>410</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -169,7 +152,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11215945-chapter-25-the-heist-peski-kids-3-stuck-in-the-mud.mp3" length="8282531" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11215945</guid>
-    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>686</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -186,7 +169,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11215955-chapter-26-part-1-photo-finish-the-peski-kids-3-stuck-in-the-mud.mp3" length="6770701" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11215955</guid>
-    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>560</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -203,7 +186,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11256168-chapter-26-part-2-photo-finish-the-peski-kids-3-stuck-in-the-mud.mp3" length="9370302" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11256168</guid>
-    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>777</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -220,7 +203,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11268744-chapter-27-the-investigation-the-peski-kids-3-stuck-in-the-mud.mp3" length="6927114" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11268744</guid>
-    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>573</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -237,7 +220,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11276161-chapter-28-identity-parade-the-peski-kids-3-stuck-in-the-mud.mp3" length="9762754" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11276161</guid>
-    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>809</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -254,7 +237,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11288590-chapter-29-what-happened-the-peski-kids-3-stuck-in-the-mud.mp3" length="8788487" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11288590</guid>
-    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>728</ns3:duration>
     <ns3:keywords />
     <ns3:season>4</ns3:season>
@@ -271,7 +254,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11297340-friday-barnes-and-the-case-of-the-polar-bear.mp3" length="27834849" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11297340</guid>
-    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>2315</ns3:duration>
     <ns3:keywords />
     <ns3:season>5</ns3:season>
@@ -288,7 +271,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11461565-friday-barnes-and-the-case-of-the-purloined-pudding.mp3" length="17879702" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11461565</guid>
-    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/11461565/transcript" type="text/html" />
     <ns2:soundbite startTime="281.0" duration="60.0" />
     <ns3:duration>1486</ns3:duration>
@@ -307,7 +290,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/11696339-friday-barnes-and-the-case-of-ian-s-dad.mp3" length="17680312" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-11696339</guid>
-    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1469</ns3:duration>
     <ns3:keywords />
     <ns3:season>5</ns3:season>
@@ -324,7 +307,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/12152350-friday-barnes-last-chance-first-two-chapters.mp3" length="17983457" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-12152350</guid>
-    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1494</ns3:duration>
     <ns3:keywords />
     <ns3:season>5</ns3:season>
@@ -341,7 +324,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/12249263-chapter-1-and-2-peski-kids-4-near-extinction.mp3" length="19017902" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-12249263</guid>
-    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1581</ns3:duration>
     <ns3:keywords />
     <ns3:season>6</ns3:season>
@@ -358,7 +341,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/12288282-chapters-3-4-5-peski-kids-4-near-extinction.mp3" length="19071509" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-12288282</guid>
-    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1585</ns3:duration>
     <ns3:keywords />
     <ns3:season>6</ns3:season>
@@ -375,11 +358,28 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/12334888-chapters-6-8-peski-kids-4-near-extinction.mp3" length="19695616" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-12334888</guid>
-    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1637</ns3:duration>
     <ns3:keywords />
     <ns3:season>6</ns3:season>
     <ns3:episode>3</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Chapters 9-11 - The Peski Kids 4</ns3:title>
+    <title>Chapters 9-11 - The Peski Kids 4</title>
+    <ns3:summary>April takes on the Bilgong rugby team so she can go on the excursion to the dinosaur park with Joe, Fin and Loretta. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
+    <description>&lt;p&gt;April takes on the Bilgong rugby team so she can go on the excursion to the dinosaur park with Joe, Fin and Loretta.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;April takes on the Bilgong rugby team so she can go on the excursion to the dinosaur park with Joe, Fin and Loretta.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/12382150-chapters-9-11-the-peski-kids-4.mp3" length="19090596" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-12382150</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns3:duration>1587</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>6</ns3:season>
+    <ns3:episode>4</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>

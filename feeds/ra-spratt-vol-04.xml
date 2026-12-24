@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 04 — Other Stories 060–079</title>
+  <title>R.A. Spratt Vol. 04 — Other Stories 061–080</title>
 
-  <lastBuildDate>Thu, 17 Dec 2026 13:20:08 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:00:02 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -42,23 +42,6 @@
   </ns3:category>
   <ns2:person role="host" href="http://raspratt.com" img="https://storage.buzzsprout.com/dvl4jzsy7f5a4e6ezan7ddrah0sl">R.A. Spratt</ns2:person>
   <item>
-    <ns3:title>Paper, Rock, Glass - Chapter 12 - The Peski Kids</ns3:title>
-    <title>Paper, Rock, Glass - Chapter 12 - The Peski Kids</title>
-    <ns3:summary>Fin is awoken by a rock. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
-    <description>&lt;p&gt;Fin is awoken by a rock.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
-    <ns4:encoded>&lt;p&gt;Fin is awoken by a rock.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
-    <enclosure url="https://www.buzzsprout.com/852289/episodes/10281336-paper-rock-glass-chapter-12-the-peski-kids.mp3" length="3546935" type="audio/mpeg" />
-    <ns3:author>R.A. Spratt</ns3:author>
-    <guid isPermaLink="false">Buzzsprout-10281336</guid>
-    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
-    <ns3:duration>291</ns3:duration>
-    <ns3:keywords />
-    <ns3:season>2</ns3:season>
-    <ns3:episode>13</ns3:episode>
-    <ns3:episodeType>full</ns3:episodeType>
-    <ns3:explicit>false</ns3:explicit>
-  </item>
-  <item>
     <ns3:title>Something Serious - Chapter 13 - The Peski Kids</ns3:title>
     <title>Something Serious - Chapter 13 - The Peski Kids</title>
     <ns3:summary>Loretta reveals that something terrible has happened to Mr Bottomley. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
@@ -67,7 +50,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10281671-something-serious-chapter-13-the-peski-kids.mp3" length="11957317" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10281671</guid>
-    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>992</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -84,7 +67,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10286702-the-investigation-begins-badly-chapter-14-the-peski-kids.mp3" length="12279909" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10286702</guid>
-    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1019</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -101,7 +84,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10336052-seriously-chapter-15-the-peski-kids.mp3" length="5946212" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10336052</guid>
-    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>491</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -118,7 +101,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10330372-at-home-chapter-16-the-peski-kids.mp3" length="7855550" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10330372</guid>
-    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330372/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330372/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330372/transcript.srt" type="application/x-subrip" />
@@ -139,7 +122,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10330638-framed-again-chapter-17-the-peski-kids.mp3" length="10261751" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10330638</guid>
-    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330638/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330638/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10330638/transcript.srt" type="application/x-subrip" />
@@ -160,7 +143,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10359311-confrontation-with-a-beauty-chapter-18-the-peski-kids.mp3" length="6267241" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10359311</guid>
-    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10359311/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10359311/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10359311/transcript.srt" type="application/x-subrip" />
@@ -181,7 +164,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10364132-something-in-the-garden-chapter-19-the-peski-kids.mp3" length="6409861" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10364132</guid>
-    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10364132/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10364132/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10364132/transcript.srt" type="application/x-subrip" />
@@ -202,7 +185,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10367033-talking-to-girls-chapter-20-the-peski-kids.mp3" length="7283800" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10367033</guid>
-    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>603</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -219,7 +202,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10402022-the-ball-chapter-21-the-peski-kids.mp3" length="9947020" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10402022</guid>
-    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402022/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402022/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402022/transcript.srt" type="application/x-subrip" />
@@ -240,7 +223,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10402094-depressed-chapter-22-the-peski-kids.mp3" length="4965366" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10402094</guid>
-    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402094/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402094/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10402094/transcript.srt" type="application/x-subrip" />
@@ -261,7 +244,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10402164-the-cockroach-races-chapter-23-the-peski-kids.mp3" length="7125817" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10402164</guid>
-    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>590</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -278,7 +261,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10443968-chapter-24-everything-goes-wrong-the-peski-kids.mp3" length="14720244" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10443968</guid>
-    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1223</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -295,7 +278,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10444042-chapter-25-the-chase-the-peski-kids.mp3" length="8718849" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10444042</guid>
-    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>722</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -312,7 +295,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10444305-chapter-26-27-the-key-the-peski-kids.mp3" length="9639828" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10444305</guid>
-    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>799</ns3:duration>
     <ns3:keywords />
     <ns3:season>2</ns3:season>
@@ -329,7 +312,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10496504-prologue-chapter-1-the-peski-kids-2-bear-in-the-woods.mp3" length="12175514" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10496504</guid>
-    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/10496504/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10496504/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/10496504/transcript.srt" type="application/x-subrip" />
@@ -350,7 +333,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10497585-chapter-2-in-town-the-peski-kids-2-bear-in-the-woods.mp3" length="8126741" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10497585</guid>
-    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>673</ns3:duration>
     <ns3:keywords />
     <ns3:season>3</ns3:season>
@@ -367,7 +350,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10497894-chapter-3-the-cat-lady-the-peski-kids-2-bear-in-the-woods.mp3" length="10921644" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10497894</guid>
-    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>906</ns3:duration>
     <ns3:keywords />
     <ns3:season>3</ns3:season>
@@ -384,7 +367,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10535775-chapter-4-hard-drive-the-peski-kids-2-bear-in-the-woods.mp3" length="9352412" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10535775</guid>
-    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>775</ns3:duration>
     <ns3:keywords />
     <ns3:season>3</ns3:season>
@@ -401,11 +384,28 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/10539564-chapter-5-part-1-community-service-the-peski-kids-2-bear-in-the-woods.mp3" length="10088471" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-10539564</guid>
-    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
     <ns3:duration>837</ns3:duration>
     <ns3:keywords />
     <ns3:season>3</ns3:season>
     <ns3:episode>5</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Chapter 5 (Part 2) - Community Service - The Peski Kids 2, Bear in the Woods</ns3:title>
+    <title>Chapter 5 (Part 2) - Community Service - The Peski Kids 2, Bear in the Woods</title>
+    <ns3:summary>When April and Loretta start pulling rubbish out of the creek, Matilda refuses to help. Wrestling ensues. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
+    <description>&lt;p&gt;When April and Loretta start pulling rubbish out of the creek, Matilda refuses to help. Wrestling ensues.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;When April and Loretta start pulling rubbish out of the creek, Matilda refuses to help. Wrestling ensues.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/10539933-chapter-5-part-2-community-service-the-peski-kids-2-bear-in-the-woods.mp3" length="6003651" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-10539933</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns3:duration>496</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>3</ns3:season>
+    <ns3:episode>6</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>

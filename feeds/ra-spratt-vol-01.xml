@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 01 — Other Stories 001–019</title>
+  <title>R.A. Spratt Vol. 01 — Other Stories 001–020</title>
 
-  <lastBuildDate>Thu, 17 Dec 2026 13:20:08 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:00:02 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -412,6 +412,25 @@
     <ns3:keywords />
     <ns3:season>1</ns3:season>
     <ns3:episode>36</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Ant and Chelly Break Records - Part 1</ns3:title>
+    <title>Ant and Chelly Break Records - Part 1</title>
+    <ns3:summary>When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it's a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives... Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... ht...</ns3:summary>
+    <description>&lt;p&gt;When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it&amp;apos;s a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives...&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;When Ant and Chelly get a book for their birthday they are a bit disgruntled, until they discover that it&amp;apos;s a book of world records. They are soon inspired to start breaking records of their own. Unfortunately their attempts nearly trigger the destruction of the world, that is until Granny arrives...&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/6011473-ant-and-chelly-break-records-part-1.mp3" length="9000027" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-6011473</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns2:transcript url="https://www.buzzsprout.com/852289/6011473/transcript" type="text/html" />
+    <ns2:soundbite startTime="138.559" duration="50.5" />
+    <ns3:duration>746</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>1</ns3:season>
+    <ns3:episode>38</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>

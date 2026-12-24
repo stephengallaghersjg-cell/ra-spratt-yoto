@@ -4,9 +4,9 @@
 <channel>
   <ns1:link href="https://rss.buzzsprout.com/852289.rss" rel="self" type="application/rss+xml" />
   <ns1:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <title>R.A. Spratt Vol. 10 — Other Stories 180–199</title>
+  <title>R.A. Spratt Vol. 10 — Other Stories 181–200</title>
 
-  <lastBuildDate>Thu, 17 Dec 2026 13:20:08 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:00:02 -0500</lastBuildDate>
   <link>http://www.raspratt.com</link>
   <language>en-gb</language>
   <copyright>© 2026 Bedtime Stories with R.A. Spratt</copyright>
@@ -42,23 +42,6 @@
   </ns3:category>
   <ns2:person role="host" href="http://raspratt.com" img="https://storage.buzzsprout.com/dvl4jzsy7f5a4e6ezan7ddrah0sl">R.A. Spratt</ns2:person>
   <item>
-    <ns3:title>Odysseus and the Day Trip to Hades</ns3:title>
-    <title>Odysseus and the Day Trip to Hades</title>
-    <ns3:summary>Odysseus travels across the sea to Hades to find out from a prophet what he must do to get home to Ithaca. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.com/live-shows/ </ns3:summary>
-    <description>&lt;p&gt;Odysseus travels across the sea to Hades to find out from a prophet what he must do to get home to Ithaca.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
-    <ns4:encoded>&lt;p&gt;Odysseus travels across the sea to Hades to find out from a prophet what he must do to get home to Ithaca.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
-    <enclosure url="https://www.buzzsprout.com/852289/episodes/17350370-odysseus-and-the-day-trip-to-hades.mp3" length="17127655" type="audio/mpeg" />
-    <ns3:author>R.A. Spratt</ns3:author>
-    <guid isPermaLink="false">Buzzsprout-17350370</guid>
-    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
-    <ns3:duration>1423</ns3:duration>
-    <ns3:keywords />
-    <ns3:season>14</ns3:season>
-    <ns3:episode>24</ns3:episode>
-    <ns3:episodeType>full</ns3:episodeType>
-    <ns3:explicit>false</ns3:explicit>
-  </item>
-  <item>
     <ns3:title>Friday Barnes and the Case of the Vegetable War</ns3:title>
     <title>Friday Barnes and the Case of the Vegetable War</title>
     <ns3:summary>When Friday finds Binky in New York, he has got himself in a spot of bother involving two senior citizens and a fight about vegetables. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this link... https://raspratt.c...</ns3:summary>
@@ -67,7 +50,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/17402489-friday-barnes-and-the-case-of-the-vegetable-war.mp3" length="13418398" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-17402489</guid>
-    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 09 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1114</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -84,7 +67,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/17496306-friday-barnes-2-under-suspicion-wrongly-accused.mp3" length="16432099" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-17496306</guid>
-    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1365</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -101,7 +84,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/17531848-reload-for-spotify-listeners-friday-barnes-2-under-suspicion.mp3" length="16432129" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-17531848</guid>
-    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1365</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -118,7 +101,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/17544824-friday-barnes-and-the-case-of-the-deadly-beans.mp3" length="18768064" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-17544824</guid>
-    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1560</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -135,7 +118,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/18118184-friday-barnes-and-the-heist-at-the-louvre.mp3" length="16806676" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-18118184</guid>
-    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1396</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -152,7 +135,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/18323574-friday-barnes-and-the-case-of-the-missing-doctor.mp3" length="15629613" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-18323574</guid>
-    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1298</ns3:duration>
     <ns3:keywords />
     <ns3:season>14</ns3:season>
@@ -169,7 +152,7 @@
     <ns3:image href="https://storage.buzzsprout.com/08tscc8oi28hrtqe961veaf5ggfq?.jpg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-18622775</guid>
-    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>1692</ns3:duration>
     <ns3:keywords />
     <ns3:season>16</ns3:season>
@@ -186,7 +169,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/18966875-friday-barnes-and-the-mystery-of-the-stolen-lunch.mp3" length="10333236" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-18966875</guid>
-    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
     <ns3:duration>857</ns3:duration>
     <ns3:keywords />
     <ns3:season>16</ns3:season>
@@ -203,7 +186,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/19630129-friday-barnes-and-the-case-at-the-embassy.mp3" length="13382650" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-19630129</guid>
-    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/19630129/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19630129/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19630129/transcript.srt" type="application/x-subrip" />
@@ -224,7 +207,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/19684476-the-elephant-s-child.mp3" length="17609116" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-19684476</guid>
-    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 31 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/19684476/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19684476/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19684476/transcript.srt" type="application/x-subrip" />
@@ -245,7 +228,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/19761185-friday-barnes-and-the-case-of-the-prodigal-dad.mp3" length="19179336" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-19761185</guid>
-    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 30 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/19761185/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19761185/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19761185/transcript.srt" type="application/x-subrip" />
@@ -266,7 +249,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/19820307-friday-barnes-and-the-case-of-the-radioactive-hair.mp3" length="15989793" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-19820307</guid>
-    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 29 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/19820307/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19820307/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19820307/transcript.srt" type="application/x-subrip" />
@@ -287,7 +270,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/19990076-friday-barnes-and-the-case-of-the-missing-homework-q-a-live-at-the-cwf.mp3" length="23850709" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-19990076</guid>
-    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/19990076/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19990076/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/19990076/transcript.srt" type="application/x-subrip" />
@@ -308,7 +291,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/20095879-friday-barnes-and-the-case-of-the-christmas-pinata.mp3" length="15059103" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20095879</guid>
-    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Tue, 27 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20095879/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20095879/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20095879/transcript.srt" type="application/x-subrip" />
@@ -329,7 +312,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/20138410-friday-barnes-and-the-case-of-the-cancelled-christmas.mp3" length="16271608" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20138410</guid>
-    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Mon, 26 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20138410/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20138410/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20138410/transcript.srt" type="application/x-subrip" />
@@ -350,7 +333,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/20173344-friday-barnes-and-the-case-of-the-swiped-switch.mp3" length="15504850" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20173344</guid>
-    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20173344/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20173344/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20173344/transcript.srt" type="application/x-subrip" />
@@ -371,7 +354,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/20206233-friday-barnes-and-the-case-of-the-thud-in-the-night.mp3" length="15825851" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20206233</guid>
-    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Sat, 24 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20206233/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20206233/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20206233/transcript.srt" type="application/x-subrip" />
@@ -392,7 +375,7 @@
     <enclosure url="https://www.buzzsprout.com/852289/episodes/20241284-friday-barnes-and-the-case-of-the-missing-donkey.mp3" length="15899824" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20241284</guid>
-    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Fri, 23 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20241284/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20241284/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20241284/transcript.srt" type="application/x-subrip" />
@@ -405,15 +388,15 @@
     <ns3:explicit>false</ns3:explicit>
   </item>
   <item>
-    <ns3:title>Friday Barnes and the Case of the Stolen Star</ns3:title>
-    <title>Friday Barnes and the Case of the Stolen Star</title>
+    <ns3:title>Friday Barnes and the Case of the Stolen Star - Part 1</ns3:title>
+    <title>Friday Barnes and the Case of the Stolen Star - Part 1</title>
     <ns3:summary>In an attempt to stop Beth from trying to kill Friday, Melanie gets Friday to tell the story of one of the many times she has helped Parker get out of trouble. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticket to a live show use this li...</ns3:summary>
     <description>&lt;p&gt;In an attempt to stop Beth from trying to kill Friday, Melanie gets Friday to tell the story of one of the many times she has helped Parker get out of trouble.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
     <ns4:encoded>&lt;p&gt;In an attempt to stop Beth from trying to kill Friday, Melanie gets Friday to tell the story of one of the many times she has helped Parker get out of trouble.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
-    <enclosure url="https://www.buzzsprout.com/852289/episodes/20275612-friday-barnes-and-the-case-of-the-stolen-star.mp3" length="12419680" type="audio/mpeg" />
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/20275612-friday-barnes-and-the-case-of-the-stolen-star-part-1.mp3" length="12419698" type="audio/mpeg" />
     <ns3:author>R.A. Spratt</ns3:author>
     <guid isPermaLink="false">Buzzsprout-20275612</guid>
-    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <pubDate>Thu, 22 Jan 2026 12:00:00 GMT</pubDate>
     <ns2:transcript url="https://www.buzzsprout.com/852289/20275612/transcript" type="text/html" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20275612/transcript.json" type="application/json" />
     <ns2:transcript url="https://www.buzzsprout.com/852289/20275612/transcript.srt" type="application/x-subrip" />
@@ -422,6 +405,27 @@
     <ns3:keywords />
     <ns3:season>18</ns3:season>
     <ns3:episode>25</ns3:episode>
+    <ns3:episodeType>full</ns3:episodeType>
+    <ns3:explicit>false</ns3:explicit>
+  </item>
+  <item>
+    <ns3:title>Friday Barnes and the Case of the Stolen Star - Part 2</ns3:title>
+    <title>Friday Barnes and the Case of the Stolen Star - Part 2</title>
+    <ns3:summary>Friday continues the tale of the time when they were back at Highcrest Academy and she helped Parker and Ian get out of trouble, when the star from the school Christmas tree went missing. Support the show at https://www.buymeacoffee.com/storiesraspratt  If you enjoyed the podcast please like, review and/or subscribe! Support the show To buy one of my books use this link... https://amzn.to/3sE3Ki2 To buy me a coffee use this link... https://buymeacoffee.com/storiesraspratt To book a ticke...</ns3:summary>
+    <description>&lt;p&gt;Friday continues the tale of the time when they were back at Highcrest Academy and she helped Parker and Ian get out of trouble, when the star from the school Christmas tree went missing.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</description>
+    <ns4:encoded>&lt;p&gt;Friday continues the tale of the time when they were back at Highcrest Academy and she helped Parker and Ian get out of trouble, when the star from the school Christmas tree went missing.&lt;/p&gt;&lt;p&gt;Support the show at &lt;a href='https://www.buymeacoffee.com/storiesraspratt'&gt;https://www.buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt; &lt;p&gt;If you enjoyed the podcast please like, review and/or subscribe!&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://www.buymeacoffee.com/storiesraspratt"&gt;Support the show&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy one of my books use this link... &lt;a href='https://amzn.to/3sE3Ki2'&gt;https://amzn.to/3sE3Ki2&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To buy me a coffee use this link... &lt;a href='https://buymeacoffee.com/storiesraspratt'&gt;https://buymeacoffee.com/storiesraspratt&lt;/a&gt;&lt;/p&gt;&lt;p&gt;To book a ticket to a live show use this link... &lt;a href='https://raspratt.com/live-shows/'&gt;https://raspratt.com/live-shows/&lt;/a&gt;&lt;/p&gt;</ns4:encoded>
+    <enclosure url="https://www.buzzsprout.com/852289/episodes/20288405-friday-barnes-and-the-case-of-the-stolen-star-part-2.mp3" length="15272897" type="audio/mpeg" />
+    <ns3:author>R.A. Spratt</ns3:author>
+    <guid isPermaLink="false">Buzzsprout-20288405</guid>
+    <pubDate>Wed, 21 Jan 2026 12:00:00 GMT</pubDate>
+    <ns2:transcript url="https://www.buzzsprout.com/852289/20288405/transcript" type="text/html" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/20288405/transcript.json" type="application/json" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/20288405/transcript.srt" type="application/x-subrip" />
+    <ns2:transcript url="https://www.buzzsprout.com/852289/20288405/transcript.vtt" type="text/vtt" />
+    <ns3:duration>1269</ns3:duration>
+    <ns3:keywords />
+    <ns3:season>18</ns3:season>
+    <ns3:episode>26</ns3:episode>
     <ns3:episodeType>full</ns3:episodeType>
     <ns3:explicit>false</ns3:explicit>
   </item>
